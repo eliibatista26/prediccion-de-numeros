@@ -1,5 +1,33 @@
 [
   {
+    "lottery": "Powerball",
+    "draw": "Powerball Double Play",
+    "draw_date": "2026-11-28",
+    "numbers": [
+      16,
+      65,
+      26,
+      41,
+      54,
+      14
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Powerball",
+    "draw": "PowerBall",
+    "draw_date": "2026-11-28",
+    "numbers": [
+      38,
+      25,
+      67,
+      1,
+      44,
+      2
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
     "lottery": "New York",
     "draw": "New York 3:30",
     "draw_date": "2026-11-28",
@@ -7,6 +35,28 @@
       57,
       68,
       12
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "New York",
+    "draw": "New York 11:30",
+    "draw_date": "2026-11-28",
+    "numbers": [
+      50,
+      39,
+      30
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "New Jersey",
+    "draw": "New Jersey Noche",
+    "draw_date": "2026-11-28",
+    "numbers": [
+      8,
+      98,
+      34
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -489,12 +539,34 @@
   },
   {
     "lottery": "Georgia",
+    "draw": "Georgia Noche",
+    "draw_date": "2026-11-28",
+    "numbers": [
+      47,
+      12,
+      52
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Georgia",
     "draw": "Georgia Día",
     "draw_date": "2026-11-28",
     "numbers": [
       18,
       26,
       33
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Florida",
+    "draw": "Florida Noche",
+    "draw_date": "2026-11-28",
+    "numbers": [
+      17,
+      3,
+      92
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -706,7 +778,8 @@
     "draw_date": "2026-11-28",
     "numbers": [
       2,
-      20
+      20,
+      65
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
