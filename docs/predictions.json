@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T22:49:27-04:00",
-  "generated_at_display": "05/12/2026 22:49",
+  "generated_at": "2026-12-06T06:59:18-04:00",
+  "generated_at_display": "06/12/2026 06:59",
   "generated_timezone": "America/Santo_Domingo",
   "requested_from_date": "2010-08-01",
   "actual_from_date": "1999-08-30",
@@ -1116,23 +1116,23 @@
       "last_results": [
         {
           "lottery": "Lotería Nacional",
-          "draw": "Gana Más",
-          "draw_date": "2026-12-05",
-          "numbers": [
-            7,
-            28,
-            64
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Lotería Nacional",
           "draw": "Lotería Nacional",
           "draw_date": "2026-12-05",
           "numbers": [
             83,
             74,
             69
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Lotería Nacional",
+          "draw": "Gana Más",
+          "draw_date": "2026-12-05",
+          "numbers": [
+            7,
+            28,
+            64
           ],
           "source": "https://www.conectate.com.do/loterias/"
         },
@@ -91807,17 +91807,17 @@
         ],
         [
           "20261205",
-          "Gana Más",
-          7,
-          28,
-          64
-        ],
-        [
-          "20261205",
           "Lotería Nacional",
           83,
           74,
           69
+        ],
+        [
+          "20261205",
+          "Gana Más",
+          7,
+          28,
+          64
         ]
       ],
       "total_results": 12945,
