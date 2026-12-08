@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T19:46:29-04:00",
-  "generated_at_display": "07/12/2026 19:46",
+  "generated_at": "2026-12-08T04:41:17-04:00",
+  "generated_at_display": "08/12/2026 04:41",
   "generated_timezone": "America/Santo_Domingo",
   "requested_from_date": "2010-08-01",
   "actual_from_date": "1999-08-30",
@@ -1128,6 +1128,17 @@
         {
           "lottery": "Lotería Nacional",
           "draw": "Lotería Nacional",
+          "draw_date": "2026-12-07",
+          "numbers": [
+            88,
+            52,
+            62
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Lotería Nacional",
+          "draw": "Lotería Nacional",
           "draw_date": "2026-12-06",
           "numbers": [
             24,
@@ -1188,17 +1199,6 @@
             69,
             53,
             84
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Lotería Nacional",
-          "draw": "Lotería Nacional",
-          "draw_date": "2026-12-03",
-          "numbers": [
-            72,
-            39,
-            63
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -91839,9 +91839,16 @@
           78,
           91,
           56
+        ],
+        [
+          "20261207",
+          "Lotería Nacional",
+          88,
+          52,
+          62
         ]
       ],
-      "total_results": 12948,
+      "total_results": 12949,
       "draws": {
         "Gana Más": {
           "suggestions": [
@@ -92179,6 +92186,17 @@
             {
               "lottery": "Lotería Nacional",
               "draw": "Lotería Nacional",
+              "draw_date": "2026-12-07",
+              "numbers": [
+                88,
+                52,
+                62
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
+            {
+              "lottery": "Lotería Nacional",
+              "draw": "Lotería Nacional",
               "draw_date": "2026-12-06",
               "numbers": [
                 24,
@@ -92252,46 +92270,19 @@
                 85
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Lotería Nacional",
-              "draw": "Lotería Nacional",
-              "draw_date": "2026-11-29",
-              "numbers": [
-                76,
-                60,
-                3
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 7702,
+          "total_results": 7703,
           "backtest": {
             "status": "ok",
             "window_days": 60,
             "tested_draws": 61,
-            "top3_any_hit_rate": 0.115,
-            "top5_any_hit_rate": 0.213,
-            "first_position_hit_rate": 0.115,
-            "average_hits_top5": 0.21,
+            "top3_any_hit_rate": 0.098,
+            "top5_any_hit_rate": 0.197,
+            "first_position_hit_rate": 0.098,
+            "average_hits_top5": 0.2,
             "confidence_label": "Media",
             "recent_evaluations": [
-              {
-                "date": "2026-12-02",
-                "actual": [
-                  "25",
-                  "29",
-                  "66"
-                ],
-                "predicted": [
-                  "14",
-                  "61",
-                  "80",
-                  "53",
-                  "75"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-03",
                 "actual": [
@@ -92346,6 +92337,22 @@
                   "24",
                   "15",
                   "18"
+                ],
+                "predicted": [
+                  "14",
+                  "61",
+                  "80",
+                  "53",
+                  "75"
+                ],
+                "hits": []
+              },
+              {
+                "date": "2026-12-07",
+                "actual": [
+                  "88",
+                  "52",
+                  "62"
                 ],
                 "predicted": [
                   "14",
@@ -92438,6 +92445,17 @@
         {
           "lottery": "Leidsa",
           "draw": "Quiniela Leidsa",
+          "draw_date": "2026-12-07",
+          "numbers": [
+            9,
+            13,
+            14
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Leidsa",
+          "draw": "Quiniela Leidsa",
           "draw_date": "2026-12-06",
           "numbers": [
             61,
@@ -92509,17 +92527,6 @@
             23,
             14,
             52
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Leidsa",
-          "draw": "Quiniela Leidsa",
-          "draw_date": "2026-11-29",
-          "numbers": [
-            6,
-            77,
-            1
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -130366,9 +130373,16 @@
           61,
           62,
           97
+        ],
+        [
+          "20261207",
+          "Quiniela Leidsa",
+          9,
+          13,
+          14
         ]
       ],
-      "total_results": 5406,
+      "total_results": 5407,
       "draws": {
         "Quiniela Leidsa": {
           "suggestions": [
@@ -130447,6 +130461,17 @@
             {
               "lottery": "Leidsa",
               "draw": "Quiniela Leidsa",
+              "draw_date": "2026-12-07",
+              "numbers": [
+                9,
+                13,
+                14
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
+            {
+              "lottery": "Leidsa",
+              "draw": "Quiniela Leidsa",
               "draw_date": "2026-12-06",
               "numbers": [
                 61,
@@ -130520,20 +130545,9 @@
                 52
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Leidsa",
-              "draw": "Quiniela Leidsa",
-              "draw_date": "2026-11-29",
-              "numbers": [
-                6,
-                77,
-                1
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 5406,
+          "total_results": 5407,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -130544,22 +130558,6 @@
             "average_hits_top5": 0.07,
             "confidence_label": "Baja",
             "recent_evaluations": [
-              {
-                "date": "2026-12-02",
-                "actual": [
-                  "19",
-                  "65",
-                  "69"
-                ],
-                "predicted": [
-                  "21",
-                  "63",
-                  "22",
-                  "57",
-                  "78"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-03",
                 "actual": [
@@ -130617,6 +130615,22 @@
                   "61",
                   "62",
                   "97"
+                ],
+                "predicted": [
+                  "21",
+                  "63",
+                  "57",
+                  "22",
+                  "78"
+                ],
+                "hits": []
+              },
+              {
+                "date": "2026-12-07",
+                "actual": [
+                  "09",
+                  "13",
+                  "14"
                 ],
                 "predicted": [
                   "21",
@@ -161069,6 +161083,17 @@
         {
           "lottery": "Loteka",
           "draw": "Quiniela Loteka",
+          "draw_date": "2026-12-07",
+          "numbers": [
+            0,
+            36,
+            41
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Loteka",
+          "draw": "Quiniela Loteka",
           "draw_date": "2026-12-06",
           "numbers": [
             3,
@@ -161140,17 +161165,6 @@
             73,
             39,
             19
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Loteka",
-          "draw": "Quiniela Loteka",
-          "draw_date": "2026-11-29",
-          "numbers": [
-            50,
-            68,
-            47
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -186152,9 +186166,16 @@
           3,
           26,
           81
+        ],
+        [
+          "20261207",
+          "Quiniela Loteka",
+          0,
+          36,
+          41
         ]
       ],
-      "total_results": 3571,
+      "total_results": 3572,
       "draws": {
         "Quiniela Loteka": {
           "suggestions": [
@@ -186233,6 +186254,17 @@
             {
               "lottery": "Loteka",
               "draw": "Quiniela Loteka",
+              "draw_date": "2026-12-07",
+              "numbers": [
+                0,
+                36,
+                41
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
+            {
+              "lottery": "Loteka",
+              "draw": "Quiniela Loteka",
               "draw_date": "2026-12-06",
               "numbers": [
                 3,
@@ -186306,20 +186338,9 @@
                 19
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Loteka",
-              "draw": "Quiniela Loteka",
-              "draw_date": "2026-11-29",
-              "numbers": [
-                50,
-                68,
-                47
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 3571,
+          "total_results": 3572,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -186330,22 +186351,6 @@
             "average_hits_top5": 0.11,
             "confidence_label": "Baja",
             "recent_evaluations": [
-              {
-                "date": "2026-12-02",
-                "actual": [
-                  "86",
-                  "43",
-                  "39"
-                ],
-                "predicted": [
-                  "19",
-                  "28",
-                  "17",
-                  "75",
-                  "98"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-03",
                 "actual": [
@@ -186400,6 +186405,22 @@
                   "03",
                   "26",
                   "81"
+                ],
+                "predicted": [
+                  "19",
+                  "28",
+                  "17",
+                  "75",
+                  "68"
+                ],
+                "hits": []
+              },
+              {
+                "date": "2026-12-07",
+                "actual": [
+                  "00",
+                  "36",
+                  "41"
                 ],
                 "predicted": [
                   "19",
