@@ -1,5 +1,245 @@
 [
   {
+    "lottery": "Lotedom",
+    "draw": "Super Palé",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      89,
+      64
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotedom",
+    "draw": "LoteDom",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      89,
+      84,
+      46
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotedom",
+    "draw": "Agarra 4",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      89,
+      84,
+      46,
+      64
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "La Suerte Dominicana",
+    "draw": "La Suerte MD",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      84,
+      65,
+      81
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "La Primera",
+    "draw": "La Primera Día",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      12,
+      88,
+      13
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "King Lottery",
+    "draw": "Pick 4 Día",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      2,
+      0,
+      3,
+      5
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "King Lottery",
+    "draw": "Pick 3 Día",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      9,
+      6,
+      9
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "King Lottery",
+    "draw": "Loto Pool Día",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      30,
+      19,
+      88,
+      67
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "King Lottery",
+    "draw": "King Lottery 12:30",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      69,
+      20,
+      35
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Haiti",
+    "draw": "Haiti Bolet 9:30 AM",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      14,
+      41,
+      69
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Haiti",
+    "draw": "Haiti Bolet 11:30 AM",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      50,
+      58,
+      88
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Haiti",
+    "draw": "Haiti Bolet 10:30 AM",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      76,
+      87,
+      33
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "La Cuarteta 10:00 AM",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      59,
+      3,
+      57,
+      29
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 9:00 AM",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      73,
+      45,
+      32
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 8:00 AM",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      43,
+      18,
+      43
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 1:00 PM",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      13,
+      36,
+      7
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 12:00 PM",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      45,
+      17,
+      96
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 11:00 AM",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      23,
+      33,
+      5
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 10:00 AM",
+    "draw_date": "2026-12-15",
+    "numbers": [
+      27,
+      3,
+      32
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Powerball",
+    "draw": "Powerball Double Play",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      33,
+      44,
+      32,
+      59,
+      67,
+      17
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Powerball",
+    "draw": "PowerBall",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      2,
+      56,
+      49,
+      1,
+      55,
+      11
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
     "lottery": "New York",
     "draw": "New York 3:30",
     "draw_date": "2026-12-14",
@@ -7,6 +247,28 @@
       90,
       91,
       12
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "New York",
+    "draw": "New York 11:30",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      51,
+      68,
+      20
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "New Jersey",
+    "draw": "New Jersey Noche",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      39,
+      0,
+      58
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -55,6 +317,18 @@
   },
   {
     "lottery": "Lotería Real",
+    "draw": "Loto Pool Noche",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      45,
+      13,
+      66,
+      71
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
     "draw": "Loto Pool",
     "draw_date": "2026-12-14",
     "numbers": [
@@ -62,6 +336,41 @@
       92,
       28,
       99
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
+    "draw": "Lotería Real Noche",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      60,
+      56,
+      5
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
+    "draw": "Chance Real",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      36,
+      4,
+      75,
+      93,
+      29
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Nacional",
+    "draw": "Lotería Nacional",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      44,
+      64,
+      35
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -86,6 +395,46 @@
       58,
       63,
       20
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Loteka",
+    "draw": "Quiniela Loteka",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      43,
+      93,
+      68
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Loteka",
+    "draw": "MegaLotto",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      12,
+      37,
+      24,
+      23,
+      28,
+      19,
+      2,
+      3
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Loteka",
+    "draw": "Mega Chances",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      20,
+      38,
+      17,
+      78,
+      34
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -119,6 +468,79 @@
       49,
       77,
       61
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Leidsa",
+    "draw": "Super Palé",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      13,
+      44
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Leidsa",
+    "draw": "Super Kino TV",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      5,
+      25,
+      4,
+      2,
+      19,
+      59,
+      11,
+      83,
+      32,
+      7,
+      53,
+      75,
+      60,
+      14,
+      51,
+      70,
+      77,
+      76,
+      34,
+      57
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Leidsa",
+    "draw": "Quiniela Leidsa",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      13,
+      21,
+      76
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Leidsa",
+    "draw": "Pega 3 Más",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      28,
+      24,
+      10
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Leidsa",
+    "draw": "Loto Pool",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      9,
+      13,
+      8,
+      30,
+      4
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -182,6 +604,18 @@
   },
   {
     "lottery": "King Lottery",
+    "draw": "Pick 4 Noche",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      5,
+      4,
+      7,
+      5
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "King Lottery",
     "draw": "Pick 4 Día",
     "draw_date": "2026-12-14",
     "numbers": [
@@ -189,6 +623,17 @@
       2,
       1,
       2
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "King Lottery",
+    "draw": "Pick 3 Noche",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      9,
+      1,
+      1
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -205,6 +650,18 @@
   },
   {
     "lottery": "King Lottery",
+    "draw": "Loto Pool Noche",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      26,
+      35,
+      63,
+      4
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "King Lottery",
     "draw": "Loto Pool Día",
     "draw_date": "2026-12-14",
     "numbers": [
@@ -212,6 +669,17 @@
       69,
       94,
       22
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "King Lottery",
+    "draw": "King Lottery 7:30",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      11,
+      54,
+      75
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -234,6 +702,17 @@
       18,
       36,
       52
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Haiti",
+    "draw": "Haiti Bolet 6:30 PM",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      66,
+      33,
+      75
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -272,6 +751,17 @@
   },
   {
     "lottery": "Georgia",
+    "draw": "Georgia Noche",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      12,
+      58,
+      48
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Georgia",
     "draw": "Georgia Día",
     "draw_date": "2026-12-14",
     "numbers": [
@@ -283,12 +773,35 @@
   },
   {
     "lottery": "Florida",
+    "draw": "Florida Noche",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      4,
+      31,
+      95
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Florida",
     "draw": "Florida Día",
     "draw_date": "2026-12-14",
     "numbers": [
       89,
       0,
       71
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "La Cuarteta 9:00 PM",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      61,
+      17,
+      58,
+      45
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -330,12 +843,34 @@
   },
   {
     "lottery": "Anguila",
+    "draw": "Anguila 9:00 PM",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      71,
+      52,
+      77
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
     "draw": "Anguila 9:00 AM",
     "draw_date": "2026-12-14",
     "numbers": [
       9,
       34,
       99
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 8:00 PM",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      55,
+      4,
+      0
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -446,6 +981,17 @@
       9,
       70,
       89
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 10:00 PM",
+    "draw_date": "2026-12-14",
+    "numbers": [
+      55,
+      86,
+      66
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
