@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T14:52:47-04:00",
-  "generated_at_display": "16/12/2026 14:52",
+  "generated_at": "2026-12-16T20:53:09-04:00",
+  "generated_at_display": "16/12/2026 20:53",
   "generated_timezone": "America/Santo_Domingo",
   "requested_from_date": "2010-08-01",
   "actual_from_date": "1999-08-30",
@@ -161318,6 +161318,17 @@
         {
           "lottery": "Loteka",
           "draw": "Quiniela Loteka",
+          "draw_date": "2026-12-16",
+          "numbers": [
+            98,
+            61,
+            68
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Loteka",
+          "draw": "Quiniela Loteka",
           "draw_date": "2026-12-15",
           "numbers": [
             67,
@@ -161389,17 +161400,6 @@
             75,
             25,
             52
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Loteka",
-          "draw": "Quiniela Loteka",
-          "draw_date": "2026-12-08",
-          "numbers": [
-            50,
-            72,
-            85
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -186464,9 +186464,16 @@
           67,
           15,
           5
+        ],
+        [
+          "20261216",
+          "Quiniela Loteka",
+          98,
+          61,
+          68
         ]
       ],
-      "total_results": 3580,
+      "total_results": 3581,
       "draws": {
         "Quiniela Loteka": {
           "suggestions": [
@@ -186545,6 +186552,17 @@
             {
               "lottery": "Loteka",
               "draw": "Quiniela Loteka",
+              "draw_date": "2026-12-16",
+              "numbers": [
+                98,
+                61,
+                68
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
+            {
+              "lottery": "Loteka",
+              "draw": "Quiniela Loteka",
               "draw_date": "2026-12-15",
               "numbers": [
                 67,
@@ -186618,46 +186636,19 @@
                 52
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Loteka",
-              "draw": "Quiniela Loteka",
-              "draw_date": "2026-12-08",
-              "numbers": [
-                50,
-                72,
-                85
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 3580,
+          "total_results": 3581,
           "backtest": {
             "status": "ok",
             "window_days": 60,
             "tested_draws": 61,
             "top3_any_hit_rate": 0.082,
-            "top5_any_hit_rate": 0.131,
+            "top5_any_hit_rate": 0.148,
             "first_position_hit_rate": 0.049,
-            "average_hits_top5": 0.13,
+            "average_hits_top5": 0.15,
             "confidence_label": "Baja",
             "recent_evaluations": [
-              {
-                "date": "2026-12-11",
-                "actual": [
-                  "50",
-                  "11",
-                  "02"
-                ],
-                "predicted": [
-                  "19",
-                  "28",
-                  "75",
-                  "17",
-                  "52"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-12",
                 "actual": [
@@ -186721,6 +186712,24 @@
                   "68"
                 ],
                 "hits": []
+              },
+              {
+                "date": "2026-12-16",
+                "actual": [
+                  "98",
+                  "61",
+                  "68"
+                ],
+                "predicted": [
+                  "19",
+                  "28",
+                  "17",
+                  "75",
+                  "68"
+                ],
+                "hits": [
+                  "68"
+                ]
               }
             ]
           }
