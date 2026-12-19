@@ -1,5 +1,16 @@
 [
   {
+    "lottery": "New York",
+    "draw": "New York 3:30",
+    "draw_date": "2026-12-19",
+    "numbers": [
+      13,
+      17,
+      89
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
     "lottery": "New Jersey",
     "draw": "New Jersey Día",
     "draw_date": "2026-12-19",
@@ -7,6 +18,16 @@
       75,
       53,
       39
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
+    "draw": "Super Palé",
+    "draw_date": "2026-12-19",
+    "numbers": [
+      38,
+      66
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -50,7 +71,21 @@
     "draw_date": "2026-12-19",
     "numbers": [
       22,
+      11,
+      13,
+      9,
       11
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Nacional",
+    "draw": "Gana Más",
+    "draw_date": "2026-12-19",
+    "numbers": [
+      66,
+      93,
+      10
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -253,6 +288,39 @@
       31,
       17,
       50
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 5:00 PM",
+    "draw_date": "2026-12-19",
+    "numbers": [
+      83,
+      56,
+      72
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 4:00 PM",
+    "draw_date": "2026-12-19",
+    "numbers": [
+      18,
+      98,
+      52
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 3:00 PM",
+    "draw_date": "2026-12-19",
+    "numbers": [
+      12,
+      38,
+      22
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
