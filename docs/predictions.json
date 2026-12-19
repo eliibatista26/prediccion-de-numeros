@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T10:21:55-04:00",
-  "generated_at_display": "19/12/2026 10:21",
+  "generated_at": "2026-12-19T14:39:03-04:00",
+  "generated_at_display": "19/12/2026 14:39",
   "generated_timezone": "America/Santo_Domingo",
   "requested_from_date": "2010-08-01",
   "actual_from_date": "1999-08-30",
-  "actual_to_date": "2026-12-18",
+  "actual_to_date": "2026-12-19",
   "disclaimer": "Estas sugerencias son estadísticas y no garantizan resultados.",
   "base_10": {
     "window": {
@@ -130951,6 +130951,17 @@
         {
           "lottery": "Lotería Real",
           "draw": "Quiniela Real",
+          "draw_date": "2026-12-19",
+          "numbers": [
+            38,
+            98,
+            8
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Lotería Real",
+          "draw": "Quiniela Real",
           "draw_date": "2026-12-18",
           "numbers": [
             60,
@@ -131022,17 +131033,6 @@
             55,
             90,
             64
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Lotería Real",
-          "draw": "Quiniela Real",
-          "draw_date": "2026-12-11",
-          "numbers": [
-            16,
-            50,
-            88
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -161046,9 +161046,16 @@
           60,
           59,
           20
+        ],
+        [
+          "20261219",
+          "Quiniela Real",
+          38,
+          98,
+          8
         ]
       ],
-      "total_results": 4287,
+      "total_results": 4288,
       "draws": {
         "Quiniela Real": {
           "suggestions": [
@@ -161127,6 +161134,17 @@
             {
               "lottery": "Lotería Real",
               "draw": "Quiniela Real",
+              "draw_date": "2026-12-19",
+              "numbers": [
+                38,
+                98,
+                8
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
+            {
+              "lottery": "Lotería Real",
+              "draw": "Quiniela Real",
               "draw_date": "2026-12-18",
               "numbers": [
                 60,
@@ -161200,20 +161218,9 @@
                 64
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Lotería Real",
-              "draw": "Quiniela Real",
-              "draw_date": "2026-12-11",
-              "numbers": [
-                16,
-                50,
-                88
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 4287,
+          "total_results": 4288,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -161224,22 +161231,6 @@
             "average_hits_top5": 0.2,
             "confidence_label": "Media",
             "recent_evaluations": [
-              {
-                "date": "2026-12-14",
-                "actual": [
-                  "08",
-                  "75",
-                  "19"
-                ],
-                "predicted": [
-                  "26",
-                  "17",
-                  "43",
-                  "65",
-                  "89"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-15",
                 "actual": [
@@ -161301,6 +161292,22 @@
                   "43",
                   "65",
                   "49"
+                ],
+                "hits": []
+              },
+              {
+                "date": "2026-12-19",
+                "actual": [
+                  "38",
+                  "98",
+                  "08"
+                ],
+                "predicted": [
+                  "26",
+                  "17",
+                  "43",
+                  "65",
+                  "59"
                 ],
                 "hits": []
               }
