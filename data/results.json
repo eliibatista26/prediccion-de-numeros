@@ -1,5 +1,33 @@
 [
   {
+    "lottery": "Powerball",
+    "draw": "Powerball Double Play",
+    "draw_date": "2026-12-21",
+    "numbers": [
+      26,
+      48,
+      55,
+      32,
+      12,
+      15
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Powerball",
+    "draw": "PowerBall",
+    "draw_date": "2026-12-21",
+    "numbers": [
+      10,
+      28,
+      52,
+      6,
+      3,
+      8
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
     "lottery": "New York",
     "draw": "New York 3:30",
     "draw_date": "2026-12-21",
@@ -7,6 +35,28 @@
       97,
       96,
       43
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "New York",
+    "draw": "New York 11:30",
+    "draw_date": "2026-12-21",
+    "numbers": [
+      30,
+      8,
+      92
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "New Jersey",
+    "draw": "New Jersey Noche",
+    "draw_date": "2026-12-21",
+    "numbers": [
+      53,
+      86,
+      68
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -489,12 +539,34 @@
   },
   {
     "lottery": "Georgia",
+    "draw": "Georgia Noche",
+    "draw_date": "2026-12-21",
+    "numbers": [
+      93,
+      28,
+      59
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Georgia",
     "draw": "Georgia Día",
     "draw_date": "2026-12-21",
     "numbers": [
       90,
       62,
       77
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Florida",
+    "draw": "Florida Noche",
+    "draw_date": "2026-12-21",
+    "numbers": [
+      20,
+      45,
+      97
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -697,6 +769,17 @@
       12,
       20,
       64
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Anguila",
+    "draw": "Anguila 10:00 PM",
+    "draw_date": "2026-12-21",
+    "numbers": [
+      92,
+      61,
+      27
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
