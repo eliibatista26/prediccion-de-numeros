@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T11:09:05-04:00",
-  "generated_at_display": "23/12/2026 11:09",
+  "generated_at": "2026-12-23T16:47:08-04:00",
+  "generated_at_display": "23/12/2026 16:47",
   "generated_timezone": "America/Santo_Domingo",
   "requested_from_date": "2010-08-01",
   "actual_from_date": "1999-08-30",
-  "actual_to_date": "2026-12-22",
+  "actual_to_date": "2026-12-23",
   "disclaimer": "Estas sugerencias son estadísticas y no garantizan resultados.",
   "base_10": {
     "window": {
@@ -1116,6 +1116,17 @@
       "last_results": [
         {
           "lottery": "Lotería Nacional",
+          "draw": "Gana Más",
+          "draw_date": "2026-12-23",
+          "numbers": [
+            33,
+            14,
+            6
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Lotería Nacional",
           "draw": "Lotería Nacional",
           "draw_date": "2026-12-22",
           "numbers": [
@@ -1188,17 +1199,6 @@
             29,
             81,
             72
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Lotería Nacional",
-          "draw": "Gana Más",
-          "draw_date": "2026-12-19",
-          "numbers": [
-            66,
-            93,
-            10
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -92056,9 +92056,16 @@
           52,
           99,
           81
+        ],
+        [
+          "20261223",
+          "Gana Más",
+          33,
+          14,
+          6
         ]
       ],
-      "total_results": 12979,
+      "total_results": 12980,
       "draws": {
         "Gana Más": {
           "suggestions": [
@@ -92137,6 +92144,17 @@
             {
               "lottery": "Lotería Nacional",
               "draw": "Gana Más",
+              "draw_date": "2026-12-23",
+              "numbers": [
+                33,
+                14,
+                6
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
+            {
+              "lottery": "Lotería Nacional",
+              "draw": "Gana Más",
               "draw_date": "2026-12-22",
               "numbers": [
                 52,
@@ -92210,20 +92228,9 @@
                 4
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Lotería Nacional",
-              "draw": "Gana Más",
-              "draw_date": "2026-12-15",
-              "numbers": [
-                52,
-                97,
-                30
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 5261,
+          "total_results": 5262,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -92234,22 +92241,6 @@
             "average_hits_top5": 0.15,
             "confidence_label": "Baja",
             "recent_evaluations": [
-              {
-                "date": "2026-12-18",
-                "actual": [
-                  "07",
-                  "30",
-                  "99"
-                ],
-                "predicted": [
-                  "41",
-                  "91",
-                  "25",
-                  "42",
-                  "32"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-19",
                 "actual": [
@@ -92311,6 +92302,22 @@
                   "25",
                   "42",
                   "32"
+                ],
+                "hits": []
+              },
+              {
+                "date": "2026-12-23",
+                "actual": [
+                  "33",
+                  "14",
+                  "06"
+                ],
+                "predicted": [
+                  "41",
+                  "91",
+                  "25",
+                  "42",
+                  "85"
                 ],
                 "hits": []
               }
@@ -131035,6 +131042,17 @@
         {
           "lottery": "Lotería Real",
           "draw": "Quiniela Real",
+          "draw_date": "2026-12-23",
+          "numbers": [
+            66,
+            11,
+            54
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Lotería Real",
+          "draw": "Quiniela Real",
           "draw_date": "2026-12-22",
           "numbers": [
             52,
@@ -131106,17 +131124,6 @@
             21,
             42,
             72
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Lotería Real",
-          "draw": "Quiniela Real",
-          "draw_date": "2026-12-15",
-          "numbers": [
-            6,
-            12,
-            16
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -161158,9 +161165,16 @@
           52,
           93,
           12
+        ],
+        [
+          "20261223",
+          "Quiniela Real",
+          66,
+          11,
+          54
         ]
       ],
-      "total_results": 4291,
+      "total_results": 4292,
       "draws": {
         "Quiniela Real": {
           "suggestions": [
@@ -161239,6 +161253,17 @@
             {
               "lottery": "Lotería Real",
               "draw": "Quiniela Real",
+              "draw_date": "2026-12-23",
+              "numbers": [
+                66,
+                11,
+                54
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
+            {
+              "lottery": "Lotería Real",
+              "draw": "Quiniela Real",
               "draw_date": "2026-12-22",
               "numbers": [
                 52,
@@ -161312,20 +161337,9 @@
                 72
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Lotería Real",
-              "draw": "Quiniela Real",
-              "draw_date": "2026-12-15",
-              "numbers": [
-                6,
-                12,
-                16
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 4291,
+          "total_results": 4292,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -161336,22 +161350,6 @@
             "average_hits_top5": 0.2,
             "confidence_label": "Media",
             "recent_evaluations": [
-              {
-                "date": "2026-12-18",
-                "actual": [
-                  "60",
-                  "59",
-                  "20"
-                ],
-                "predicted": [
-                  "26",
-                  "17",
-                  "43",
-                  "65",
-                  "49"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-19",
                 "actual": [
@@ -161413,6 +161411,22 @@
                   "43",
                   "65",
                   "59"
+                ],
+                "hits": []
+              },
+              {
+                "date": "2026-12-23",
+                "actual": [
+                  "66",
+                  "11",
+                  "54"
+                ],
+                "predicted": [
+                  "26",
+                  "17",
+                  "43",
+                  "65",
+                  "49"
                 ],
                 "hits": []
               }
