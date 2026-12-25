@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T16:34:59-04:00",
-  "generated_at_display": "24/12/2026 16:34",
+  "generated_at": "2026-12-24T20:41:42-04:00",
+  "generated_at_display": "24/12/2026 20:41",
   "generated_timezone": "America/Santo_Domingo",
   "requested_from_date": "2010-08-01",
   "actual_from_date": "1999-08-30",
@@ -161535,6 +161535,17 @@
         {
           "lottery": "Loteka",
           "draw": "Quiniela Loteka",
+          "draw_date": "2026-12-24",
+          "numbers": [
+            59,
+            6,
+            20
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Loteka",
+          "draw": "Quiniela Loteka",
           "draw_date": "2026-12-23",
           "numbers": [
             69,
@@ -161606,17 +161617,6 @@
             65,
             34,
             88
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Loteka",
-          "draw": "Quiniela Loteka",
-          "draw_date": "2026-12-16",
-          "numbers": [
-            98,
-            61,
-            68
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -186737,9 +186737,16 @@
           69,
           17,
           17
+        ],
+        [
+          "20261224",
+          "Quiniela Loteka",
+          59,
+          6,
+          20
         ]
       ],
-      "total_results": 3588,
+      "total_results": 3589,
       "draws": {
         "Quiniela Loteka": {
           "suggestions": [
@@ -186818,6 +186825,17 @@
             {
               "lottery": "Loteka",
               "draw": "Quiniela Loteka",
+              "draw_date": "2026-12-24",
+              "numbers": [
+                59,
+                6,
+                20
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
+            {
+              "lottery": "Loteka",
+              "draw": "Quiniela Loteka",
               "draw_date": "2026-12-23",
               "numbers": [
                 69,
@@ -186891,20 +186909,9 @@
                 88
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Loteka",
-              "draw": "Quiniela Loteka",
-              "draw_date": "2026-12-16",
-              "numbers": [
-                98,
-                61,
-                68
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 3588,
+          "total_results": 3589,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -186915,22 +186922,6 @@
             "average_hits_top5": 0.15,
             "confidence_label": "Baja",
             "recent_evaluations": [
-              {
-                "date": "2026-12-19",
-                "actual": [
-                  "31",
-                  "79",
-                  "82"
-                ],
-                "predicted": [
-                  "19",
-                  "68",
-                  "28",
-                  "17",
-                  "75"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-20",
                 "actual": [
@@ -186996,6 +186987,22 @@
                 "hits": [
                   "17"
                 ]
+              },
+              {
+                "date": "2026-12-24",
+                "actual": [
+                  "59",
+                  "06",
+                  "20"
+                ],
+                "predicted": [
+                  "17",
+                  "68",
+                  "28",
+                  "19",
+                  "98"
+                ],
+                "hits": []
               }
             ]
           }
