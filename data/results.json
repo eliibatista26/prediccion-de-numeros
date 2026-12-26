@@ -1,5 +1,30 @@
 [
   {
+    "lottery": "New York",
+    "draw": "New York 11:30",
+    "draw_date": "2026-12-25",
+    "numbers": [
+      99,
+      81,
+      41
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Mega Millions",
+    "draw": "Mega Millions",
+    "draw_date": "2026-12-25",
+    "numbers": [
+      65,
+      42,
+      18,
+      3,
+      30,
+      6
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
     "lottery": "Lotería Real",
     "draw": "Quiniela Real",
     "draw_date": "2026-12-25",
@@ -129,11 +154,33 @@
   },
   {
     "lottery": "Georgia",
+    "draw": "Georgia Noche",
+    "draw_date": "2026-12-25",
+    "numbers": [
+      84,
+      10,
+      82
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Georgia",
     "draw": "Georgia Día",
     "draw_date": "2026-12-25",
     "numbers": [
       74,
       73,
+      81
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Florida",
+    "draw": "Florida Noche",
+    "draw_date": "2026-12-25",
+    "numbers": [
+      99,
+      52,
       81
     ],
     "source": "https://www.conectate.com.do/loterias/"
