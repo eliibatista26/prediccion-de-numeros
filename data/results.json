@@ -23,6 +23,32 @@
   },
   {
     "lottery": "Lotería Real",
+    "draw": "Loto Real",
+    "draw_date": "2026-12-25",
+    "numbers": [
+      24,
+      30,
+      32,
+      13,
+      16,
+      1
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
+    "draw": "Loto Pool Noche",
+    "draw_date": "2026-12-25",
+    "numbers": [
+      88,
+      8,
+      61,
+      34
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
     "draw": "Loto Pool",
     "draw_date": "2026-12-25",
     "numbers": [
@@ -30,6 +56,30 @@
       89,
       95,
       41
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
+    "draw": "Lotería Real Noche",
+    "draw_date": "2026-12-25",
+    "numbers": [
+      53,
+      17,
+      44
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
+    "draw": "Chance Real",
+    "draw_date": "2026-12-25",
+    "numbers": [
+      78,
+      45,
+      33,
+      19,
+      67
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
