@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T19:19:51-04:00",
-  "generated_at_display": "27/12/2026 19:19",
+  "generated_at": "2026-12-27T22:58:41-04:00",
+  "generated_at_display": "27/12/2026 22:58",
   "generated_timezone": "America/Santo_Domingo",
   "requested_from_date": "2010-08-01",
   "actual_from_date": "1999-08-30",
@@ -1116,23 +1116,23 @@
       "last_results": [
         {
           "lottery": "Lotería Nacional",
-          "draw": "Gana Más",
-          "draw_date": "2026-12-27",
-          "numbers": [
-            11,
-            76,
-            39
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Lotería Nacional",
           "draw": "Lotería Nacional",
           "draw_date": "2026-12-27",
           "numbers": [
             66,
             35,
             73
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Lotería Nacional",
+          "draw": "Gana Más",
+          "draw_date": "2026-12-27",
+          "numbers": [
+            11,
+            76,
+            39
           ],
           "source": "https://www.conectate.com.do/loterias/"
         },
@@ -92087,17 +92087,17 @@
         ],
         [
           "20261227",
-          "Gana Más",
-          11,
-          76,
-          39
-        ],
-        [
-          "20261227",
           "Lotería Nacional",
           66,
           35,
           73
+        ],
+        [
+          "20261227",
+          "Gana Más",
+          11,
+          76,
+          39
         ]
       ],
       "total_results": 12985,
@@ -161598,6 +161598,17 @@
         {
           "lottery": "Loteka",
           "draw": "Quiniela Loteka",
+          "draw_date": "2026-12-27",
+          "numbers": [
+            52,
+            2,
+            40
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Loteka",
+          "draw": "Quiniela Loteka",
           "draw_date": "2026-12-26",
           "numbers": [
             90,
@@ -161669,17 +161680,6 @@
             31,
             79,
             82
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Loteka",
-          "draw": "Quiniela Loteka",
-          "draw_date": "2026-12-18",
-          "numbers": [
-            81,
-            55,
-            0
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -186814,9 +186814,16 @@
           90,
           22,
           47
+        ],
+        [
+          "20261227",
+          "Quiniela Loteka",
+          52,
+          2,
+          40
         ]
       ],
-      "total_results": 3590,
+      "total_results": 3591,
       "draws": {
         "Quiniela Loteka": {
           "suggestions": [
@@ -186895,6 +186902,17 @@
             {
               "lottery": "Loteka",
               "draw": "Quiniela Loteka",
+              "draw_date": "2026-12-27",
+              "numbers": [
+                52,
+                2,
+                40
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
+            {
+              "lottery": "Loteka",
+              "draw": "Quiniela Loteka",
               "draw_date": "2026-12-26",
               "numbers": [
                 90,
@@ -186968,20 +186986,9 @@
                 82
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Loteka",
-              "draw": "Quiniela Loteka",
-              "draw_date": "2026-12-18",
-              "numbers": [
-                81,
-                55,
-                0
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 3590,
+          "total_results": 3591,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -186992,22 +186999,6 @@
             "average_hits_top5": 0.15,
             "confidence_label": "Baja",
             "recent_evaluations": [
-              {
-                "date": "2026-12-21",
-                "actual": [
-                  "89",
-                  "01",
-                  "88"
-                ],
-                "predicted": [
-                  "19",
-                  "68",
-                  "28",
-                  "17",
-                  "98"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-22",
                 "actual": [
@@ -187070,6 +187061,22 @@
                   "68",
                   "28",
                   "19",
+                  "98"
+                ],
+                "hits": []
+              },
+              {
+                "date": "2026-12-27",
+                "actual": [
+                  "52",
+                  "02",
+                  "40"
+                ],
+                "predicted": [
+                  "17",
+                  "28",
+                  "19",
+                  "68",
                   "98"
                 ],
                 "hits": []
