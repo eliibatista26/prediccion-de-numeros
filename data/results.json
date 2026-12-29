@@ -1,5 +1,44 @@
 [
   {
+    "lottery": "Anguila",
+    "draw": "Anguila 8:00 AM",
+    "draw_date": "2026-12-29",
+    "numbers": [
+      62,
+      59,
+      62
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Powerball",
+    "draw": "Powerball Double Play",
+    "draw_date": "2026-12-28",
+    "numbers": [
+      40,
+      46,
+      2,
+      67,
+      29,
+      7
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Powerball",
+    "draw": "PowerBall",
+    "draw_date": "2026-12-28",
+    "numbers": [
+      53,
+      43,
+      39,
+      12,
+      40,
+      18
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
     "lottery": "New York",
     "draw": "New York 3:30",
     "draw_date": "2026-12-28",
@@ -506,6 +545,17 @@
       58,
       3,
       53
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Georgia",
+    "draw": "Georgia Noche",
+    "draw_date": "2026-12-28",
+    "numbers": [
+      19,
+      86,
+      5
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
