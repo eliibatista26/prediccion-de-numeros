@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T06:36:59-04:00",
-  "generated_at_display": "31/12/2026 06:36",
+  "generated_at": "2026-12-31T14:10:34-04:00",
+  "generated_at_display": "31/12/2026 14:10",
   "generated_timezone": "America/Santo_Domingo",
   "requested_from_date": "2010-08-01",
   "actual_from_date": "1999-08-30",
-  "actual_to_date": "2026-12-30",
+  "actual_to_date": "2026-12-31",
   "disclaimer": "Estas sugerencias son estadísticas y no garantizan resultados.",
   "base_10": {
     "window": {
@@ -131163,6 +131163,17 @@
         {
           "lottery": "Lotería Real",
           "draw": "Quiniela Real",
+          "draw_date": "2026-12-31",
+          "numbers": [
+            81,
+            29,
+            31
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Lotería Real",
+          "draw": "Quiniela Real",
           "draw_date": "2026-12-30",
           "numbers": [
             2,
@@ -131234,17 +131245,6 @@
             59,
             26,
             27
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Lotería Real",
-          "draw": "Quiniela Real",
-          "draw_date": "2026-12-23",
-          "numbers": [
-            66,
-            11,
-            54
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -161342,9 +161342,16 @@
           2,
           22,
           53
+        ],
+        [
+          "20261231",
+          "Quiniela Real",
+          81,
+          29,
+          31
         ]
       ],
-      "total_results": 4299,
+      "total_results": 4300,
       "draws": {
         "Quiniela Real": {
           "suggestions": [
@@ -161423,6 +161430,17 @@
             {
               "lottery": "Lotería Real",
               "draw": "Quiniela Real",
+              "draw_date": "2026-12-31",
+              "numbers": [
+                81,
+                29,
+                31
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
+            {
+              "lottery": "Lotería Real",
+              "draw": "Quiniela Real",
               "draw_date": "2026-12-30",
               "numbers": [
                 2,
@@ -161496,20 +161514,9 @@
                 27
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Lotería Real",
-              "draw": "Quiniela Real",
-              "draw_date": "2026-12-23",
-              "numbers": [
-                66,
-                11,
-                54
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 4299,
+          "total_results": 4300,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -161520,22 +161527,6 @@
             "average_hits_top5": 0.15,
             "confidence_label": "Baja",
             "recent_evaluations": [
-              {
-                "date": "2026-12-26",
-                "actual": [
-                  "52",
-                  "73",
-                  "34"
-                ],
-                "predicted": [
-                  "26",
-                  "17",
-                  "65",
-                  "43",
-                  "59"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-27",
                 "actual": [
@@ -161592,6 +161583,22 @@
                   "02",
                   "22",
                   "53"
+                ],
+                "predicted": [
+                  "26",
+                  "17",
+                  "65",
+                  "43",
+                  "59"
+                ],
+                "hits": []
+              },
+              {
+                "date": "2026-12-31",
+                "actual": [
+                  "81",
+                  "29",
+                  "31"
                 ],
                 "predicted": [
                   "26",
