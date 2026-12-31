@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T18:25:43-04:00",
-  "generated_at_display": "30/12/2026 18:25",
+  "generated_at": "2026-12-30T23:00:27-04:00",
+  "generated_at_display": "30/12/2026 23:00",
   "generated_timezone": "America/Santo_Domingo",
   "requested_from_date": "2010-08-01",
   "actual_from_date": "1999-08-30",
@@ -9,17 +9,25 @@
   "base_10": {
     "window": {
       "from": "2010-08-01",
-      "to": "2026-12-28",
-      "results": 23458
+      "to": "2026-12-30",
+      "results": 23468
     },
     "top_10_repeated": [
       {
         "number": "52",
-        "count": 12
+        "count": 11
       },
       {
         "number": "11",
         "count": 9
+      },
+      {
+        "number": "16",
+        "count": 9
+      },
+      {
+        "number": "02",
+        "count": 8
       },
       {
         "number": "66",
@@ -30,20 +38,8 @@
         "count": 8
       },
       {
-        "number": "16",
+        "number": "53",
         "count": 8
-      },
-      {
-        "number": "96",
-        "count": 7
-      },
-      {
-        "number": "73",
-        "count": 7
-      },
-      {
-        "number": "02",
-        "count": 7
       },
       {
         "number": "87",
@@ -51,6 +47,10 @@
       },
       {
         "number": "34",
+        "count": 7
+      },
+      {
+        "number": "20",
         "count": 7
       }
     ],
@@ -64,20 +64,20 @@
         "count": 768
       },
       {
+        "number": "14",
+        "count": 766
+      },
+      {
         "number": "21",
         "count": 766
       },
       {
-        "number": "14",
-        "count": 765
-      },
-      {
         "number": "43",
-        "count": 754
+        "count": 755
       },
       {
         "number": "17",
-        "count": 751
+        "count": 752
       },
       {
         "number": "32",
@@ -100,61 +100,61 @@
       "1": [
         {
           "number": "79",
-          "delay_days": 108,
+          "delay_days": 110,
           "last_seen": "2026-09-11",
           "frequency": 215
         },
         {
           "number": "49",
-          "delay_days": 81,
+          "delay_days": 83,
           "last_seen": "2026-10-08",
           "frequency": 239
         },
         {
           "number": "71",
-          "delay_days": 65,
+          "delay_days": 67,
           "last_seen": "2026-10-24",
           "frequency": 240
         },
         {
           "number": "99",
-          "delay_days": 58,
+          "delay_days": 60,
           "last_seen": "2026-10-31",
           "frequency": 218
         },
         {
           "number": "35",
-          "delay_days": 57,
+          "delay_days": 59,
           "last_seen": "2026-11-01",
           "frequency": 221
         },
         {
           "number": "22",
-          "delay_days": 57,
+          "delay_days": 59,
           "last_seen": "2026-11-01",
           "frequency": 215
         },
         {
           "number": "57",
-          "delay_days": 47,
+          "delay_days": 49,
           "last_seen": "2026-11-11",
           "frequency": 241
         },
         {
           "number": "03",
-          "delay_days": 43,
+          "delay_days": 45,
           "last_seen": "2026-11-15",
           "frequency": 252
         },
         {
           "number": "48",
-          "delay_days": 43,
+          "delay_days": 45,
           "last_seen": "2026-11-15",
           "frequency": 206
         },
         {
           "number": "47",
-          "delay_days": 39,
+          "delay_days": 41,
           "last_seen": "2026-11-19",
           "frequency": 214
         }
@@ -162,124 +162,124 @@
       "2": [
         {
           "number": "04",
-          "delay_days": 83,
+          "delay_days": 85,
           "last_seen": "2026-10-06",
           "frequency": 235
         },
         {
           "number": "84",
-          "delay_days": 82,
+          "delay_days": 84,
           "last_seen": "2026-10-07",
           "frequency": 222
         },
         {
           "number": "51",
-          "delay_days": 74,
+          "delay_days": 76,
           "last_seen": "2026-10-15",
           "frequency": 227
         },
         {
           "number": "58",
-          "delay_days": 71,
+          "delay_days": 73,
           "last_seen": "2026-10-18",
           "frequency": 227
         },
         {
           "number": "24",
-          "delay_days": 62,
+          "delay_days": 64,
           "last_seen": "2026-10-27",
           "frequency": 235
         },
         {
           "number": "00",
-          "delay_days": 55,
+          "delay_days": 57,
           "last_seen": "2026-11-03",
           "frequency": 259
         },
         {
           "number": "66",
-          "delay_days": 48,
+          "delay_days": 50,
           "last_seen": "2026-11-10",
           "frequency": 249
         },
         {
           "number": "78",
-          "delay_days": 47,
+          "delay_days": 49,
           "last_seen": "2026-11-11",
           "frequency": 244
         },
         {
-          "number": "89",
-          "delay_days": 47,
-          "last_seen": "2026-11-11",
-          "frequency": 234
-        },
-        {
           "number": "49",
-          "delay_days": 46,
+          "delay_days": 48,
           "last_seen": "2026-11-12",
           "frequency": 233
+        },
+        {
+          "number": "10",
+          "delay_days": 48,
+          "last_seen": "2026-11-12",
+          "frequency": 218
         }
       ],
       "3": [
         {
           "number": "21",
-          "delay_days": 84,
+          "delay_days": 86,
           "last_seen": "2026-10-05",
           "frequency": 262
         },
         {
           "number": "59",
-          "delay_days": 70,
+          "delay_days": 72,
           "last_seen": "2026-10-19",
           "frequency": 225
         },
         {
-          "number": "57",
-          "delay_days": 60,
-          "last_seen": "2026-10-29",
-          "frequency": 241
-        },
-        {
           "number": "77",
-          "delay_days": 53,
+          "delay_days": 55,
           "last_seen": "2026-11-05",
           "frequency": 236
         },
         {
           "number": "97",
-          "delay_days": 50,
+          "delay_days": 52,
           "last_seen": "2026-11-08",
           "frequency": 208
         },
         {
           "number": "15",
-          "delay_days": 47,
+          "delay_days": 49,
           "last_seen": "2026-11-11",
           "frequency": 220
         },
         {
           "number": "37",
-          "delay_days": 44,
+          "delay_days": 46,
           "last_seen": "2026-11-14",
           "frequency": 258
         },
         {
           "number": "83",
-          "delay_days": 44,
+          "delay_days": 46,
           "last_seen": "2026-11-14",
           "frequency": 228
         },
         {
           "number": "44",
-          "delay_days": 44,
+          "delay_days": 46,
           "last_seen": "2026-11-14",
           "frequency": 226
         },
         {
           "number": "71",
-          "delay_days": 43,
+          "delay_days": 45,
           "last_seen": "2026-11-15",
+          "frequency": 239
+        },
+        {
+          "number": "91",
+          "delay_days": 43,
+          "last_seen": "2026-11-17",
           "frequency": 239
         }
       ]
@@ -289,51 +289,51 @@
         "1": [
           {
             "number": "96",
-            "delay_days": 307,
+            "delay_days": 309,
             "frequency": 57
           },
           {
             "number": "74",
-            "delay_days": 265,
+            "delay_days": 267,
             "frequency": 61
           },
           {
             "number": "67",
-            "delay_days": 249,
+            "delay_days": 251,
             "frequency": 50
           }
         ],
         "2": [
           {
             "number": "68",
-            "delay_days": 595,
+            "delay_days": 597,
             "frequency": 46
           },
           {
             "number": "78",
-            "delay_days": 496,
+            "delay_days": 498,
             "frequency": 64
           },
           {
             "number": "69",
-            "delay_days": 457,
+            "delay_days": 459,
             "frequency": 53
           }
         ],
         "3": [
           {
             "number": "09",
-            "delay_days": 475,
+            "delay_days": 477,
             "frequency": 60
           },
           {
             "number": "17",
-            "delay_days": 465,
+            "delay_days": 467,
             "frequency": 45
           },
           {
             "number": "30",
-            "delay_days": 313,
+            "delay_days": 315,
             "frequency": 51
           }
         ]
@@ -342,51 +342,51 @@
         "1": [
           {
             "number": "01",
-            "delay_days": 1150,
+            "delay_days": 1152,
             "frequency": 26
           },
           {
             "number": "61",
-            "delay_days": 1123,
+            "delay_days": 1125,
             "frequency": 29
           },
           {
             "number": "44",
-            "delay_days": 1102,
+            "delay_days": 1104,
             "frequency": 20
           }
         ],
         "2": [
           {
             "number": "84",
-            "delay_days": 1076,
+            "delay_days": 1078,
             "frequency": 29
           },
           {
             "number": "62",
-            "delay_days": 839,
+            "delay_days": 841,
             "frequency": 23
           },
           {
             "number": "26",
-            "delay_days": 533,
+            "delay_days": 535,
             "frequency": 31
           }
         ],
         "3": [
           {
             "number": "07",
-            "delay_days": 1219,
+            "delay_days": 1221,
             "frequency": 25
           },
           {
             "number": "49",
-            "delay_days": 1218,
+            "delay_days": 1220,
             "frequency": 20
           },
           {
             "number": "60",
-            "delay_days": 1042,
+            "delay_days": 1044,
             "frequency": 35
           }
         ]
@@ -395,51 +395,51 @@
         "1": [
           {
             "number": "63",
-            "delay_days": 384,
+            "delay_days": 386,
             "frequency": 66
           },
           {
             "number": "18",
-            "delay_days": 372,
+            "delay_days": 374,
             "frequency": 46
           },
           {
             "number": "30",
-            "delay_days": 340,
+            "delay_days": 342,
             "frequency": 44
           }
         ],
         "2": [
           {
             "number": "16",
-            "delay_days": 674,
+            "delay_days": 676,
             "frequency": 51
           },
           {
             "number": "86",
-            "delay_days": 421,
+            "delay_days": 423,
             "frequency": 36
           },
           {
             "number": "26",
-            "delay_days": 393,
+            "delay_days": 395,
             "frequency": 57
           }
         ],
         "3": [
           {
             "number": "72",
-            "delay_days": 597,
+            "delay_days": 599,
             "frequency": 37
           },
           {
             "number": "08",
-            "delay_days": 391,
+            "delay_days": 393,
             "frequency": 49
           },
           {
             "number": "57",
-            "delay_days": 358,
+            "delay_days": 360,
             "frequency": 48
           }
         ]
@@ -448,51 +448,51 @@
         "1": [
           {
             "number": "45",
-            "delay_days": 467,
+            "delay_days": 469,
             "frequency": 56
           },
           {
             "number": "92",
-            "delay_days": 427,
+            "delay_days": 429,
             "frequency": 46
           },
           {
             "number": "99",
-            "delay_days": 390,
+            "delay_days": 392,
             "frequency": 47
           }
         ],
         "2": [
           {
             "number": "49",
-            "delay_days": 671,
+            "delay_days": 673,
             "frequency": 46
           },
           {
             "number": "23",
-            "delay_days": 519,
+            "delay_days": 521,
             "frequency": 51
           },
           {
             "number": "16",
-            "delay_days": 485,
+            "delay_days": 487,
             "frequency": 49
           }
         ],
         "3": [
           {
             "number": "32",
-            "delay_days": 481,
+            "delay_days": 483,
             "frequency": 54
           },
           {
             "number": "49",
-            "delay_days": 376,
+            "delay_days": 378,
             "frequency": 56
           },
           {
             "number": "02",
-            "delay_days": 339,
+            "delay_days": 341,
             "frequency": 52
           }
         ]
@@ -501,51 +501,51 @@
         "1": [
           {
             "number": "29",
-            "delay_days": 540,
+            "delay_days": 542,
             "frequency": 38
           },
           {
             "number": "53",
-            "delay_days": 450,
+            "delay_days": 452,
             "frequency": 48
           },
           {
             "number": "22",
-            "delay_days": 433,
+            "delay_days": 435,
             "frequency": 22
           }
         ],
         "2": [
           {
             "number": "00",
-            "delay_days": 386,
+            "delay_days": 388,
             "frequency": 32
           },
           {
             "number": "56",
-            "delay_days": 374,
+            "delay_days": 376,
             "frequency": 38
           },
           {
             "number": "64",
-            "delay_days": 282,
+            "delay_days": 284,
             "frequency": 33
           }
         ],
         "3": [
           {
             "number": "96",
-            "delay_days": 505,
+            "delay_days": 507,
             "frequency": 40
           },
           {
             "number": "46",
-            "delay_days": 389,
+            "delay_days": 391,
             "frequency": 52
           },
           {
             "number": "09",
-            "delay_days": 386,
+            "delay_days": 388,
             "frequency": 27
           }
         ]
@@ -637,88 +637,88 @@
     ],
     "active_mirrors": [
       {
+        "number": "16",
+        "mirror": "61",
+        "diff_days": 0,
+        "days_ago_a": 1,
+        "days_ago_b": 1
+      },
+      {
         "number": "24",
         "mirror": "42",
         "diff_days": 0,
-        "days_ago_a": 2,
-        "days_ago_b": 2
+        "days_ago_a": 4,
+        "days_ago_b": 4
+      },
+      {
+        "number": "18",
+        "mirror": "81",
+        "diff_days": 1,
+        "days_ago_a": 0,
+        "days_ago_b": 1
       },
       {
         "number": "13",
         "mirror": "31",
         "diff_days": 1,
         "days_ago_a": 1,
-        "days_ago_b": 0
+        "days_ago_b": 2
+      },
+      {
+        "number": "45",
+        "mirror": "54",
+        "diff_days": 1,
+        "days_ago_a": 1,
+        "days_ago_b": 2
+      },
+      {
+        "number": "78",
+        "mirror": "87",
+        "diff_days": 1,
+        "days_ago_a": 1,
+        "days_ago_b": 2
       },
       {
         "number": "36",
         "mirror": "63",
         "diff_days": 1,
-        "days_ago_a": 7,
-        "days_ago_b": 8
-      },
-      {
-        "number": "89",
-        "mirror": "98",
-        "diff_days": 1,
-        "days_ago_a": 7,
-        "days_ago_b": 8
+        "days_ago_a": 9,
+        "days_ago_b": 10
       },
       {
         "number": "08",
         "mirror": "80",
         "diff_days": 1,
-        "days_ago_a": 9,
-        "days_ago_b": 8
+        "days_ago_a": 11,
+        "days_ago_b": 10
       },
       {
-        "number": "14",
-        "mirror": "41",
+        "number": "06",
+        "mirror": "60",
         "diff_days": 2,
         "days_ago_a": 0,
         "days_ago_b": 2
       },
       {
+        "number": "29",
+        "mirror": "92",
+        "diff_days": 2,
+        "days_ago_a": 0,
+        "days_ago_b": 2
+      },
+      {
+        "number": "37",
+        "mirror": "73",
+        "diff_days": 2,
+        "days_ago_a": 1,
+        "days_ago_b": 3
+      },
+      {
         "number": "68",
         "mirror": "86",
         "diff_days": 2,
-        "days_ago_a": 12,
-        "days_ago_b": 10
-      },
-      {
-        "number": "02",
-        "mirror": "20",
-        "diff_days": 3,
-        "days_ago_a": 1,
-        "days_ago_b": 4
-      },
-      {
-        "number": "27",
-        "mirror": "72",
-        "diff_days": 3,
-        "days_ago_a": 4,
-        "days_ago_b": 7
-      },
-      {
-        "number": "07",
-        "mirror": "70",
-        "diff_days": 4,
-        "days_ago_a": 1,
-        "days_ago_b": 5
-      },
-      {
-        "number": "18",
-        "mirror": "81",
-        "diff_days": 4,
-        "days_ago_a": 2,
-        "days_ago_b": 6
-      },
-      {
-        "number": "06",
-        "mirror": "60",
-        "diff_days": 4,
-        "days_ago_a": 4,
-        "days_ago_b": 0
+        "days_ago_a": 14,
+        "days_ago_b": 12
       }
     ],
     "moving_numbers": [
@@ -838,11 +838,11 @@
     "strength_ranking": [
       {
         "number": "52",
-        "score": 302.01,
+        "score": 274.01,
         "frequency": 738,
         "recent": 6,
-        "recent_7": 4,
-        "recent_30": 12,
+        "recent_7": 2,
+        "recent_30": 11,
         "coincidences": 72,
         "drags": 20,
         "mirror": "25",
@@ -850,11 +850,11 @@
       },
       {
         "number": "16",
-        "score": 265.1,
-        "frequency": 705,
+        "score": 264.24,
+        "frequency": 706,
         "recent": 8,
-        "recent_7": 4,
-        "recent_30": 8,
+        "recent_7": 3,
+        "recent_30": 9,
         "coincidences": 64,
         "drags": 24,
         "mirror": "61",
@@ -862,7 +862,7 @@
       },
       {
         "number": "34",
-        "score": 256.44,
+        "score": 257.47,
         "frequency": 747,
         "recent": 6,
         "recent_7": 3,
@@ -873,11 +873,35 @@
         "moves": 4
       },
       {
+        "number": "02",
+        "score": 241.8,
+        "frequency": 695,
+        "recent": 4,
+        "recent_7": 3,
+        "recent_30": 8,
+        "coincidences": 64,
+        "drags": 21,
+        "mirror": "20",
+        "moves": 4
+      },
+      {
+        "number": "40",
+        "score": 241.28,
+        "frequency": 684,
+        "recent": 6,
+        "recent_7": 3,
+        "recent_30": 7,
+        "coincidences": 51,
+        "drags": 20,
+        "mirror": "04",
+        "moves": 4
+      },
+      {
         "number": "87",
-        "score": 247.59,
+        "score": 237.62,
         "frequency": 729,
         "recent": 5,
-        "recent_7": 4,
+        "recent_7": 3,
         "recent_30": 7,
         "coincidences": 74,
         "drags": 22,
@@ -885,46 +909,34 @@
         "moves": 4
       },
       {
-        "number": "73",
-        "score": 233.26,
-        "frequency": 699,
-        "recent": 3,
-        "recent_7": 3,
-        "recent_30": 7,
-        "coincidences": 58,
-        "drags": 22,
-        "mirror": "37",
-        "moves": 4
-      },
-      {
-        "number": "40",
-        "score": 233.17,
-        "frequency": 683,
+        "number": "07",
+        "score": 234.03,
+        "frequency": 704,
         "recent": 6,
         "recent_7": 3,
-        "recent_30": 6,
-        "coincidences": 51,
-        "drags": 20,
-        "mirror": "04",
+        "recent_30": 7,
+        "coincidences": 50,
+        "drags": 19,
+        "mirror": "70",
         "moves": 4
       },
       {
-        "number": "02",
-        "score": 229.69,
-        "frequency": 694,
-        "recent": 4,
-        "recent_7": 3,
-        "recent_30": 7,
-        "coincidences": 64,
-        "drags": 21,
-        "mirror": "20",
+        "number": "53",
+        "score": 231.48,
+        "frequency": 711,
+        "recent": 5,
+        "recent_7": 2,
+        "recent_30": 8,
+        "coincidences": 58,
+        "drags": 25,
+        "mirror": "35",
         "moves": 4
       },
       {
         "number": "59",
-        "score": 228.08,
+        "score": 225.08,
         "frequency": 716,
-        "recent": 5,
+        "recent": 4,
         "recent_7": 2,
         "recent_30": 5,
         "coincidences": 61,
@@ -933,22 +945,10 @@
         "moves": 4
       },
       {
-        "number": "07",
-        "score": 222.92,
-        "frequency": 703,
-        "recent": 5,
-        "recent_7": 3,
-        "recent_30": 6,
-        "coincidences": 50,
-        "drags": 19,
-        "mirror": "70",
-        "moves": 4
-      },
-      {
         "number": "20",
-        "score": 220.32,
+        "score": 218.35,
         "frequency": 720,
-        "recent": 5,
+        "recent": 4,
         "recent_7": 1,
         "recent_30": 7,
         "coincidences": 53,
@@ -960,11 +960,11 @@
     "elite_group": [
       {
         "number": "52",
-        "score": 302.01,
+        "score": 274.01,
         "frequency": 738,
         "recent": 6,
-        "recent_7": 4,
-        "recent_30": 12,
+        "recent_7": 2,
+        "recent_30": 11,
         "coincidences": 72,
         "drags": 20,
         "mirror": "25",
@@ -972,11 +972,11 @@
       },
       {
         "number": "16",
-        "score": 265.1,
-        "frequency": 705,
+        "score": 264.24,
+        "frequency": 706,
         "recent": 8,
-        "recent_7": 4,
-        "recent_30": 8,
+        "recent_7": 3,
+        "recent_30": 9,
         "coincidences": 64,
         "drags": 24,
         "mirror": "61",
@@ -984,7 +984,7 @@
       },
       {
         "number": "34",
-        "score": 256.44,
+        "score": 257.47,
         "frequency": 747,
         "recent": 6,
         "recent_7": 3,
@@ -995,37 +995,37 @@
         "moves": 4
       },
       {
-        "number": "87",
-        "score": 247.59,
-        "frequency": 729,
-        "recent": 5,
-        "recent_7": 4,
-        "recent_30": 7,
-        "coincidences": 74,
-        "drags": 22,
-        "mirror": "78",
+        "number": "02",
+        "score": 241.8,
+        "frequency": 695,
+        "recent": 4,
+        "recent_7": 3,
+        "recent_30": 8,
+        "coincidences": 64,
+        "drags": 21,
+        "mirror": "20",
         "moves": 4
       },
       {
-        "number": "73",
-        "score": 233.26,
-        "frequency": 699,
-        "recent": 3,
+        "number": "40",
+        "score": 241.28,
+        "frequency": 684,
+        "recent": 6,
         "recent_7": 3,
         "recent_30": 7,
-        "coincidences": 58,
-        "drags": 22,
-        "mirror": "37",
+        "coincidences": 51,
+        "drags": 20,
+        "mirror": "04",
         "moves": 4
       }
     ],
     "leader": {
       "number": "52",
-      "score": 302.01,
+      "score": 274.01,
       "frequency": 738,
       "recent": 6,
-      "recent_7": 4,
-      "recent_30": 12,
+      "recent_7": 2,
+      "recent_30": 11,
       "coincidences": 72,
       "drags": 20,
       "mirror": "25",
@@ -1044,73 +1044,73 @@
       "suggestions": [
         {
           "number": "14",
-          "score": 458.84,
+          "score": 458.86,
           "frequency": 457,
-          "delay_days": 5,
-          "recent_frequency": 1
-        },
-        {
-          "number": "25",
-          "score": 425.86,
-          "frequency": 424,
           "delay_days": 7,
           "recent_frequency": 1
         },
         {
+          "number": "25",
+          "score": 425.87,
+          "frequency": 424,
+          "delay_days": 9,
+          "recent_frequency": 1
+        },
+        {
           "number": "26",
-          "score": 425.25,
+          "score": 425.27,
           "frequency": 425,
-          "delay_days": 31,
+          "delay_days": 33,
           "recent_frequency": 0
         },
         {
           "number": "64",
-          "score": 424.67,
+          "score": 424.68,
           "frequency": 421,
-          "delay_days": 8,
+          "delay_days": 10,
           "recent_frequency": 2
         },
         {
           "number": "61",
-          "score": 424.29,
+          "score": 424.3,
           "frequency": 424,
-          "delay_days": 35,
+          "delay_days": 37,
           "recent_frequency": 0
         },
         {
           "number": "91",
-          "score": 423.17,
+          "score": 423.19,
           "frequency": 423,
-          "delay_days": 21,
+          "delay_days": 23,
           "recent_frequency": 0
         },
         {
           "number": "34",
-          "score": 422.69,
+          "score": 422.71,
           "frequency": 419,
-          "delay_days": 11,
-          "recent_frequency": 2
-        },
-        {
-          "number": "87",
-          "score": 421.6,
-          "frequency": 415,
-          "delay_days": 0,
+          "delay_days": 13,
           "recent_frequency": 2
         },
         {
           "number": "80",
-          "score": 420.87,
+          "score": 420.88,
           "frequency": 419,
-          "delay_days": 8,
+          "delay_days": 10,
           "recent_frequency": 1
         },
         {
           "number": "63",
-          "score": 420.67,
+          "score": 420.68,
           "frequency": 417,
-          "delay_days": 8,
+          "delay_days": 10,
           "recent_frequency": 2
+        },
+        {
+          "number": "88",
+          "score": 419.19,
+          "frequency": 419,
+          "delay_days": 23,
+          "recent_frequency": 0
         }
       ],
       "last_results": [
@@ -1122,6 +1122,17 @@
             38,
             6,
             7
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
+        {
+          "lottery": "Lotería Nacional",
+          "draw": "Lotería Nacional",
+          "draw_date": "2026-12-30",
+          "numbers": [
+            29,
+            22,
+            57
           ],
           "source": "https://www.conectate.com.do/loterias/"
         },
@@ -1188,17 +1199,6 @@
             11,
             76,
             39
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Lotería Nacional",
-          "draw": "Lotería Nacional",
-          "draw_date": "2026-12-26",
-          "numbers": [
-            2,
-            87,
-            24
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -92133,80 +92133,87 @@
           38,
           6,
           7
+        ],
+        [
+          "20261230",
+          "Lotería Nacional",
+          29,
+          22,
+          57
         ]
       ],
-      "total_results": 12990,
+      "total_results": 12991,
       "draws": {
         "Gana Más": {
           "suggestions": [
             {
               "number": "41",
-              "score": 195.62,
+              "score": 193.83,
               "frequency": 192,
-              "delay_days": 2,
-              "recent_frequency": 2
+              "delay_days": 4,
+              "recent_frequency": 1
             },
             {
               "number": "91",
-              "score": 186.77,
+              "score": 186.79,
               "frequency": 183,
-              "delay_days": 21,
+              "delay_days": 23,
               "recent_frequency": 2
             },
             {
               "number": "25",
-              "score": 179.74,
+              "score": 179.76,
               "frequency": 176,
-              "delay_days": 17,
+              "delay_days": 19,
               "recent_frequency": 2
             },
             {
               "number": "42",
-              "score": 179.61,
+              "score": 179.62,
               "frequency": 179,
-              "delay_days": 74,
+              "delay_days": 76,
               "recent_frequency": 0
             },
             {
               "number": "85",
-              "score": 178.66,
+              "score": 178.67,
               "frequency": 175,
-              "delay_days": 7,
+              "delay_days": 9,
               "recent_frequency": 2
             },
             {
               "number": "89",
-              "score": 178.39,
+              "score": 178.4,
               "frequency": 178,
-              "delay_days": 47,
+              "delay_days": 49,
               "recent_frequency": 0
             },
             {
               "number": "60",
-              "score": 178.04,
+              "score": 178.05,
               "frequency": 176,
-              "delay_days": 29,
+              "delay_days": 31,
               "recent_frequency": 1
             },
             {
               "number": "32",
-              "score": 177.3,
+              "score": 177.31,
               "frequency": 177,
-              "delay_days": 36,
+              "delay_days": 38,
               "recent_frequency": 0
             },
             {
               "number": "64",
-              "score": 176.67,
+              "score": 176.68,
               "frequency": 173,
-              "delay_days": 8,
+              "delay_days": 10,
               "recent_frequency": 2
             },
             {
               "number": "88",
-              "score": 175.26,
+              "score": 175.28,
               "frequency": 175,
-              "delay_days": 32,
+              "delay_days": 34,
               "recent_frequency": 0
             }
           ],
@@ -92400,76 +92407,87 @@
           "suggestions": [
             {
               "number": "14",
-              "score": 292.05,
+              "score": 290.26,
               "frequency": 290,
-              "delay_days": 30,
-              "recent_frequency": 1
+              "delay_days": 32,
+              "recent_frequency": 0
             },
             {
               "number": "53",
-              "score": 265.95,
-              "frequency": 264,
-              "delay_days": 18,
-              "recent_frequency": 1
+              "score": 268.61,
+              "frequency": 265,
+              "delay_days": 1,
+              "recent_frequency": 2
             },
             {
               "number": "61",
-              "score": 265.45,
+              "score": 265.47,
               "frequency": 265,
-              "delay_days": 55,
+              "delay_days": 57,
               "recent_frequency": 0
             },
             {
               "number": "75",
-              "score": 264.75,
+              "score": 264.76,
               "frequency": 261,
-              "delay_days": 18,
-              "recent_frequency": 2
-            },
-            {
-              "number": "87",
-              "score": 260.4,
-              "frequency": 252,
-              "delay_days": 0,
-              "recent_frequency": 3
-            },
-            {
-              "number": "80",
-              "score": 260.02,
-              "frequency": 258,
-              "delay_days": 27,
-              "recent_frequency": 1
-            },
-            {
-              "number": "07",
-              "score": 255.9,
-              "frequency": 254,
-              "delay_days": 12,
-              "recent_frequency": 1
-            },
-            {
-              "number": "62",
-              "score": 254.76,
-              "frequency": 251,
               "delay_days": 20,
               "recent_frequency": 2
             },
             {
-              "number": "26",
-              "score": 254.05,
-              "frequency": 252,
-              "delay_days": 31,
+              "number": "80",
+              "score": 260.04,
+              "frequency": 258,
+              "delay_days": 29,
               "recent_frequency": 1
             },
             {
+              "number": "87",
+              "score": 257.42,
+              "frequency": 252,
+              "delay_days": 2,
+              "recent_frequency": 3
+            },
+            {
+              "number": "07",
+              "score": 255.92,
+              "frequency": 254,
+              "delay_days": 14,
+              "recent_frequency": 1
+            },
+            {
+              "number": "62",
+              "score": 254.78,
+              "frequency": 251,
+              "delay_days": 22,
+              "recent_frequency": 2
+            },
+            {
               "number": "01",
-              "score": 253.51,
+              "score": 253.53,
               "frequency": 253,
-              "delay_days": 62,
+              "delay_days": 64,
               "recent_frequency": 0
+            },
+            {
+              "number": "25",
+              "score": 253.47,
+              "frequency": 248,
+              "delay_days": 9,
+              "recent_frequency": 3
             }
           ],
           "last_results": [
+            {
+              "lottery": "Lotería Nacional",
+              "draw": "Lotería Nacional",
+              "draw_date": "2026-12-30",
+              "numbers": [
+                29,
+                22,
+                57
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
             {
               "lottery": "Lotería Nacional",
               "draw": "Lotería Nacional",
@@ -92546,20 +92564,9 @@
                 99
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Lotería Nacional",
-              "draw": "Lotería Nacional",
-              "draw_date": "2026-12-20",
-              "numbers": [
-                83,
-                11,
-                63
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 7723,
+          "total_results": 7724,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -92570,22 +92577,6 @@
             "average_hits_top5": 0.2,
             "confidence_label": "Media",
             "recent_evaluations": [
-              {
-                "date": "2026-12-23",
-                "actual": [
-                  "70",
-                  "73",
-                  "50"
-                ],
-                "predicted": [
-                  "14",
-                  "53",
-                  "61",
-                  "75",
-                  "80"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-26",
                 "actual": [
@@ -92651,6 +92642,22 @@
                 "hits": [
                   "53"
                 ]
+              },
+              {
+                "date": "2026-12-30",
+                "actual": [
+                  "29",
+                  "22",
+                  "57"
+                ],
+                "predicted": [
+                  "14",
+                  "53",
+                  "61",
+                  "75",
+                  "80"
+                ],
+                "hits": []
               }
             ]
           }
@@ -92661,76 +92668,87 @@
       "suggestions": [
         {
           "number": "21",
-          "score": 201.92,
+          "score": 201.93,
           "frequency": 200,
-          "delay_days": 14,
+          "delay_days": 16,
           "recent_frequency": 1
         },
         {
           "number": "22",
-          "score": 189.67,
+          "score": 189.68,
           "frequency": 186,
-          "delay_days": 8,
+          "delay_days": 10,
           "recent_frequency": 2
         },
         {
           "number": "63",
-          "score": 188.4,
+          "score": 188.42,
           "frequency": 188,
-          "delay_days": 49,
+          "delay_days": 51,
           "recent_frequency": 0
         },
         {
           "number": "57",
-          "score": 185.72,
+          "score": 185.74,
           "frequency": 185,
-          "delay_days": 88,
+          "delay_days": 90,
           "recent_frequency": 0
         },
         {
           "number": "52",
-          "score": 182.69,
+          "score": 182.71,
           "frequency": 179,
-          "delay_days": 11,
+          "delay_days": 13,
           "recent_frequency": 2
         },
         {
           "number": "51",
-          "score": 181.94,
+          "score": 181.96,
           "frequency": 180,
-          "delay_days": 17,
-          "recent_frequency": 1
-        },
-        {
-          "number": "60",
-          "score": 181.8,
-          "frequency": 177,
-          "delay_days": 0,
+          "delay_days": 19,
           "recent_frequency": 1
         },
         {
           "number": "81",
-          "score": 181.77,
+          "score": 181.79,
           "frequency": 181,
-          "delay_days": 94,
+          "delay_days": 96,
           "recent_frequency": 0
         },
         {
           "number": "58",
-          "score": 181.7,
+          "score": 181.72,
           "frequency": 178,
-          "delay_days": 12,
+          "delay_days": 14,
           "recent_frequency": 2
         },
         {
+          "number": "78",
+          "score": 180.81,
+          "frequency": 179,
+          "delay_days": 1,
+          "recent_frequency": 1
+        },
+        {
           "number": "37",
-          "score": 180.58,
+          "score": 180.59,
           "frequency": 180,
-          "delay_days": 70,
+          "delay_days": 72,
           "recent_frequency": 0
         }
       ],
       "last_results": [
+        {
+          "lottery": "Leidsa",
+          "draw": "Quiniela Leidsa",
+          "draw_date": "2026-12-30",
+          "numbers": [
+            18,
+            65,
+            99
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
         {
           "lottery": "Leidsa",
           "draw": "Quiniela Leidsa",
@@ -92805,17 +92823,6 @@
             54,
             36,
             72
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Leidsa",
-          "draw": "Quiniela Leidsa",
-          "draw_date": "2026-12-20",
-          "numbers": [
-            93,
-            32,
-            22
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -130809,84 +130816,102 @@
           45,
           89,
           78
+        ],
+        [
+          "20261230",
+          "Quiniela Leidsa",
+          18,
+          65,
+          99
         ]
       ],
-      "total_results": 5427,
+      "total_results": 5428,
       "draws": {
         "Quiniela Leidsa": {
           "suggestions": [
             {
               "number": "21",
-              "score": 201.92,
+              "score": 201.93,
               "frequency": 200,
-              "delay_days": 14,
+              "delay_days": 16,
               "recent_frequency": 1
             },
             {
               "number": "22",
-              "score": 189.67,
+              "score": 189.68,
               "frequency": 186,
-              "delay_days": 8,
+              "delay_days": 10,
               "recent_frequency": 2
             },
             {
               "number": "63",
-              "score": 188.4,
+              "score": 188.42,
               "frequency": 188,
-              "delay_days": 49,
+              "delay_days": 51,
               "recent_frequency": 0
             },
             {
               "number": "57",
-              "score": 185.72,
+              "score": 185.74,
               "frequency": 185,
-              "delay_days": 88,
+              "delay_days": 90,
               "recent_frequency": 0
             },
             {
               "number": "52",
-              "score": 182.69,
+              "score": 182.71,
               "frequency": 179,
-              "delay_days": 11,
+              "delay_days": 13,
               "recent_frequency": 2
             },
             {
               "number": "51",
-              "score": 181.94,
+              "score": 181.96,
               "frequency": 180,
-              "delay_days": 17,
-              "recent_frequency": 1
-            },
-            {
-              "number": "60",
-              "score": 181.8,
-              "frequency": 177,
-              "delay_days": 0,
+              "delay_days": 19,
               "recent_frequency": 1
             },
             {
               "number": "81",
-              "score": 181.77,
+              "score": 181.79,
               "frequency": 181,
-              "delay_days": 94,
+              "delay_days": 96,
               "recent_frequency": 0
             },
             {
               "number": "58",
-              "score": 181.7,
+              "score": 181.72,
               "frequency": 178,
-              "delay_days": 12,
+              "delay_days": 14,
               "recent_frequency": 2
             },
             {
+              "number": "78",
+              "score": 180.81,
+              "frequency": 179,
+              "delay_days": 1,
+              "recent_frequency": 1
+            },
+            {
               "number": "37",
-              "score": 180.58,
+              "score": 180.59,
               "frequency": 180,
-              "delay_days": 70,
+              "delay_days": 72,
               "recent_frequency": 0
             }
           ],
           "last_results": [
+            {
+              "lottery": "Leidsa",
+              "draw": "Quiniela Leidsa",
+              "draw_date": "2026-12-30",
+              "numbers": [
+                18,
+                65,
+                99
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
             {
               "lottery": "Leidsa",
               "draw": "Quiniela Leidsa",
@@ -130963,20 +130988,9 @@
                 72
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Leidsa",
-              "draw": "Quiniela Leidsa",
-              "draw_date": "2026-12-20",
-              "numbers": [
-                93,
-                32,
-                22
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 5427,
+          "total_results": 5428,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -130987,22 +131001,6 @@
             "average_hits_top5": 0.08,
             "confidence_label": "Baja",
             "recent_evaluations": [
-              {
-                "date": "2026-12-23",
-                "actual": [
-                  "65",
-                  "87",
-                  "07"
-                ],
-                "predicted": [
-                  "21",
-                  "22",
-                  "63",
-                  "57",
-                  "52"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-26",
                 "actual": [
@@ -131066,6 +131064,22 @@
                   "52"
                 ],
                 "hits": []
+              },
+              {
+                "date": "2026-12-30",
+                "actual": [
+                  "18",
+                  "65",
+                  "99"
+                ],
+                "predicted": [
+                  "21",
+                  "22",
+                  "63",
+                  "57",
+                  "52"
+                ],
+                "hits": []
               }
             ]
           }
@@ -131076,72 +131090,72 @@
       "suggestions": [
         {
           "number": "26",
-          "score": 179.2,
+          "score": 174.42,
           "frequency": 169,
-          "delay_days": 0,
-          "recent_frequency": 4
+          "delay_days": 2,
+          "recent_frequency": 3
         },
         {
           "number": "17",
-          "score": 157.96,
+          "score": 157.98,
           "frequency": 156,
-          "delay_days": 20,
+          "delay_days": 22,
           "recent_frequency": 1
         },
         {
           "number": "65",
-          "score": 155.02,
+          "score": 155.04,
           "frequency": 153,
-          "delay_days": 27,
+          "delay_days": 29,
           "recent_frequency": 1
         },
         {
           "number": "43",
-          "score": 153.27,
+          "score": 153.29,
           "frequency": 153,
-          "delay_days": 33,
+          "delay_days": 35,
           "recent_frequency": 0
         },
         {
           "number": "59",
-          "score": 151.63,
+          "score": 151.65,
           "frequency": 148,
-          "delay_days": 4,
+          "delay_days": 6,
           "recent_frequency": 2
         },
         {
           "number": "49",
-          "score": 149.38,
+          "score": 149.39,
           "frequency": 149,
-          "delay_days": 46,
+          "delay_days": 48,
           "recent_frequency": 0
         },
         {
           "number": "34",
-          "score": 148.42,
+          "score": 148.43,
           "frequency": 143,
-          "delay_days": 2,
+          "delay_days": 4,
           "recent_frequency": 3
         },
         {
           "number": "52",
-          "score": 148.42,
+          "score": 148.43,
           "frequency": 143,
-          "delay_days": 2,
+          "delay_days": 4,
           "recent_frequency": 3
         },
         {
           "number": "89",
-          "score": 148.34,
+          "score": 148.35,
           "frequency": 148,
-          "delay_days": 41,
+          "delay_days": 43,
           "recent_frequency": 0
         },
         {
           "number": "21",
-          "score": 147.9,
+          "score": 147.92,
           "frequency": 146,
-          "delay_days": 12,
+          "delay_days": 14,
           "recent_frequency": 1
         }
       ],
@@ -161336,72 +161350,72 @@
           "suggestions": [
             {
               "number": "26",
-              "score": 179.2,
+              "score": 174.42,
               "frequency": 169,
-              "delay_days": 0,
-              "recent_frequency": 4
+              "delay_days": 2,
+              "recent_frequency": 3
             },
             {
               "number": "17",
-              "score": 157.96,
+              "score": 157.98,
               "frequency": 156,
-              "delay_days": 20,
+              "delay_days": 22,
               "recent_frequency": 1
             },
             {
               "number": "65",
-              "score": 155.02,
+              "score": 155.04,
               "frequency": 153,
-              "delay_days": 27,
+              "delay_days": 29,
               "recent_frequency": 1
             },
             {
               "number": "43",
-              "score": 153.27,
+              "score": 153.29,
               "frequency": 153,
-              "delay_days": 33,
+              "delay_days": 35,
               "recent_frequency": 0
             },
             {
               "number": "59",
-              "score": 151.63,
+              "score": 151.65,
               "frequency": 148,
-              "delay_days": 4,
+              "delay_days": 6,
               "recent_frequency": 2
             },
             {
               "number": "49",
-              "score": 149.38,
+              "score": 149.39,
               "frequency": 149,
-              "delay_days": 46,
+              "delay_days": 48,
               "recent_frequency": 0
             },
             {
               "number": "34",
-              "score": 148.42,
+              "score": 148.43,
               "frequency": 143,
-              "delay_days": 2,
+              "delay_days": 4,
               "recent_frequency": 3
             },
             {
               "number": "52",
-              "score": 148.42,
+              "score": 148.43,
               "frequency": 143,
-              "delay_days": 2,
+              "delay_days": 4,
               "recent_frequency": 3
             },
             {
               "number": "89",
-              "score": 148.34,
+              "score": 148.35,
               "frequency": 148,
-              "delay_days": 41,
+              "delay_days": 43,
               "recent_frequency": 0
             },
             {
               "number": "21",
-              "score": 147.9,
+              "score": 147.92,
               "frequency": 146,
-              "delay_days": 12,
+              "delay_days": 14,
               "recent_frequency": 1
             }
           ],
@@ -161597,76 +161611,87 @@
       "suggestions": [
         {
           "number": "17",
-          "score": 132.64,
+          "score": 132.66,
           "frequency": 129,
-          "delay_days": 5,
-          "recent_frequency": 2
-        },
-        {
-          "number": "28",
-          "score": 131.04,
-          "frequency": 130,
-          "delay_days": 127,
-          "recent_frequency": 0
-        },
-        {
-          "number": "19",
-          "score": 131.03,
-          "frequency": 129,
-          "delay_days": 28,
-          "recent_frequency": 1
-        },
-        {
-          "number": "52",
-          "score": 129.41,
-          "frequency": 124,
-          "delay_days": 1,
-          "recent_frequency": 3
-        },
-        {
-          "number": "68",
-          "score": 129.3,
-          "frequency": 122,
-          "delay_days": 12,
-          "recent_frequency": 4
-        },
-        {
-          "number": "98",
-          "score": 128.67,
-          "frequency": 125,
-          "delay_days": 8,
-          "recent_frequency": 2
-        },
-        {
-          "number": "75",
-          "score": 126.96,
-          "frequency": 125,
-          "delay_days": 19,
-          "recent_frequency": 1
-        },
-        {
-          "number": "61",
-          "score": 122.9,
-          "frequency": 121,
-          "delay_days": 12,
-          "recent_frequency": 1
-        },
-        {
-          "number": "01",
-          "score": 122.66,
-          "frequency": 119,
           "delay_days": 7,
           "recent_frequency": 2
         },
         {
-          "number": "84",
-          "score": 122.33,
+          "number": "28",
+          "score": 131.06,
+          "frequency": 130,
+          "delay_days": 129,
+          "recent_frequency": 0
+        },
+        {
+          "number": "19",
+          "score": 131.05,
+          "frequency": 129,
+          "delay_days": 30,
+          "recent_frequency": 1
+        },
+        {
+          "number": "52",
+          "score": 129.42,
+          "frequency": 124,
+          "delay_days": 3,
+          "recent_frequency": 3
+        },
+        {
+          "number": "98",
+          "score": 128.68,
+          "frequency": 125,
+          "delay_days": 10,
+          "recent_frequency": 2
+        },
+        {
+          "number": "68",
+          "score": 127.52,
           "frequency": 122,
-          "delay_days": 40,
+          "delay_days": 14,
+          "recent_frequency": 3
+        },
+        {
+          "number": "75",
+          "score": 126.97,
+          "frequency": 125,
+          "delay_days": 21,
+          "recent_frequency": 1
+        },
+        {
+          "number": "61",
+          "score": 125.61,
+          "frequency": 122,
+          "delay_days": 1,
+          "recent_frequency": 2
+        },
+        {
+          "number": "01",
+          "score": 122.67,
+          "frequency": 119,
+          "delay_days": 9,
+          "recent_frequency": 2
+        },
+        {
+          "number": "84",
+          "score": 122.35,
+          "frequency": 122,
+          "delay_days": 42,
           "recent_frequency": 0
         }
       ],
       "last_results": [
+        {
+          "lottery": "Loteka",
+          "draw": "Quiniela Loteka",
+          "draw_date": "2026-12-30",
+          "numbers": [
+            43,
+            40,
+            76
+          ],
+          "source": "https://www.conectate.com.do/loterias/"
+        },
         {
           "lottery": "Loteka",
           "draw": "Quiniela Loteka",
@@ -161741,17 +161766,6 @@
             9,
             16,
             2
-          ],
-          "source": "https://www.conectate.com.do/loterias/"
-        },
-        {
-          "lottery": "Loteka",
-          "draw": "Quiniela Loteka",
-          "draw_date": "2026-12-21",
-          "numbers": [
-            89,
-            1,
-            88
           ],
           "source": "https://www.conectate.com.do/loterias/"
         }
@@ -186907,84 +186921,102 @@
           55,
           61,
           13
+        ],
+        [
+          "20261230",
+          "Quiniela Loteka",
+          43,
+          40,
+          76
         ]
       ],
-      "total_results": 3593,
+      "total_results": 3594,
       "draws": {
         "Quiniela Loteka": {
           "suggestions": [
             {
               "number": "17",
-              "score": 132.64,
+              "score": 132.66,
               "frequency": 129,
-              "delay_days": 5,
-              "recent_frequency": 2
-            },
-            {
-              "number": "28",
-              "score": 131.04,
-              "frequency": 130,
-              "delay_days": 127,
-              "recent_frequency": 0
-            },
-            {
-              "number": "19",
-              "score": 131.03,
-              "frequency": 129,
-              "delay_days": 28,
-              "recent_frequency": 1
-            },
-            {
-              "number": "52",
-              "score": 129.41,
-              "frequency": 124,
-              "delay_days": 1,
-              "recent_frequency": 3
-            },
-            {
-              "number": "68",
-              "score": 129.3,
-              "frequency": 122,
-              "delay_days": 12,
-              "recent_frequency": 4
-            },
-            {
-              "number": "98",
-              "score": 128.67,
-              "frequency": 125,
-              "delay_days": 8,
-              "recent_frequency": 2
-            },
-            {
-              "number": "75",
-              "score": 126.96,
-              "frequency": 125,
-              "delay_days": 19,
-              "recent_frequency": 1
-            },
-            {
-              "number": "61",
-              "score": 122.9,
-              "frequency": 121,
-              "delay_days": 12,
-              "recent_frequency": 1
-            },
-            {
-              "number": "01",
-              "score": 122.66,
-              "frequency": 119,
               "delay_days": 7,
               "recent_frequency": 2
             },
             {
-              "number": "84",
-              "score": 122.33,
+              "number": "28",
+              "score": 131.06,
+              "frequency": 130,
+              "delay_days": 129,
+              "recent_frequency": 0
+            },
+            {
+              "number": "19",
+              "score": 131.05,
+              "frequency": 129,
+              "delay_days": 30,
+              "recent_frequency": 1
+            },
+            {
+              "number": "52",
+              "score": 129.42,
+              "frequency": 124,
+              "delay_days": 3,
+              "recent_frequency": 3
+            },
+            {
+              "number": "98",
+              "score": 128.68,
+              "frequency": 125,
+              "delay_days": 10,
+              "recent_frequency": 2
+            },
+            {
+              "number": "68",
+              "score": 127.52,
               "frequency": 122,
-              "delay_days": 40,
+              "delay_days": 14,
+              "recent_frequency": 3
+            },
+            {
+              "number": "75",
+              "score": 126.97,
+              "frequency": 125,
+              "delay_days": 21,
+              "recent_frequency": 1
+            },
+            {
+              "number": "61",
+              "score": 125.61,
+              "frequency": 122,
+              "delay_days": 1,
+              "recent_frequency": 2
+            },
+            {
+              "number": "01",
+              "score": 122.67,
+              "frequency": 119,
+              "delay_days": 9,
+              "recent_frequency": 2
+            },
+            {
+              "number": "84",
+              "score": 122.35,
+              "frequency": 122,
+              "delay_days": 42,
               "recent_frequency": 0
             }
           ],
           "last_results": [
+            {
+              "lottery": "Loteka",
+              "draw": "Quiniela Loteka",
+              "draw_date": "2026-12-30",
+              "numbers": [
+                43,
+                40,
+                76
+              ],
+              "source": "https://www.conectate.com.do/loterias/"
+            },
             {
               "lottery": "Loteka",
               "draw": "Quiniela Loteka",
@@ -187061,20 +187093,9 @@
                 2
               ],
               "source": "https://www.conectate.com.do/loterias/"
-            },
-            {
-              "lottery": "Loteka",
-              "draw": "Quiniela Loteka",
-              "draw_date": "2026-12-21",
-              "numbers": [
-                89,
-                1,
-                88
-              ],
-              "source": "https://www.conectate.com.do/loterias/"
             }
           ],
-          "total_results": 3593,
+          "total_results": 3594,
           "backtest": {
             "status": "ok",
             "window_days": 60,
@@ -187085,22 +187106,6 @@
             "average_hits_top5": 0.15,
             "confidence_label": "Baja",
             "recent_evaluations": [
-              {
-                "date": "2026-12-24",
-                "actual": [
-                  "59",
-                  "06",
-                  "20"
-                ],
-                "predicted": [
-                  "17",
-                  "68",
-                  "28",
-                  "19",
-                  "98"
-                ],
-                "hits": []
-              },
               {
                 "date": "2026-12-26",
                 "actual": [
@@ -187155,6 +187160,22 @@
                   "55",
                   "61",
                   "13"
+                ],
+                "predicted": [
+                  "17",
+                  "28",
+                  "19",
+                  "52",
+                  "68"
+                ],
+                "hits": []
+              },
+              {
+                "date": "2026-12-30",
+                "actual": [
+                  "43",
+                  "40",
+                  "76"
                 ],
                 "predicted": [
                   "17",
