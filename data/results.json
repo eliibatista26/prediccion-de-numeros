@@ -45,6 +45,32 @@
   },
   {
     "lottery": "Lotería Real",
+    "draw": "Loto Real",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      10,
+      20,
+      4,
+      24,
+      6,
+      1
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
+    "draw": "Loto Pool Noche",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      75,
+      25,
+      54,
+      21
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
     "draw": "Loto Pool",
     "draw_date": "2027-01-01",
     "numbers": [
@@ -52,6 +78,30 @@
       42,
       10,
       34
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
+    "draw": "Lotería Real Noche",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      52,
+      40,
+      13
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Lotería Real",
+    "draw": "Chance Real",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      62,
+      36,
+      35,
+      32,
+      16
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
