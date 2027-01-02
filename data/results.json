@@ -11,6 +11,28 @@
     "source": "https://www.conectate.com.do/loterias/"
   },
   {
+    "lottery": "New York",
+    "draw": "New York 11:30",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      41,
+      78,
+      11
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "New Jersey",
+    "draw": "New Jersey Noche",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      79,
+      99,
+      81
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
     "lottery": "New Jersey",
     "draw": "New Jersey Día",
     "draw_date": "2027-01-01",
@@ -18,6 +40,20 @@
       30,
       76,
       18
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Mega Millions",
+    "draw": "Mega Millions",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      41,
+      17,
+      15,
+      21,
+      69,
+      4
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
@@ -151,12 +187,34 @@
   },
   {
     "lottery": "Georgia",
+    "draw": "Georgia Noche",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      71,
+      20,
+      31
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Georgia",
     "draw": "Georgia Día",
     "draw_date": "2027-01-01",
     "numbers": [
       77,
       55,
       16
+    ],
+    "source": "https://www.conectate.com.do/loterias/"
+  },
+  {
+    "lottery": "Florida",
+    "draw": "Florida Noche",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      50,
+      50,
+      10
     ],
     "source": "https://www.conectate.com.do/loterias/"
   },
